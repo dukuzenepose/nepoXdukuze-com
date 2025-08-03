@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dukuzumuremyi Jean Nepomuscene portifolio.com</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .animate-marquee {
+      animation: marquee 10s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+  <div class="container mx-auto px-4 py-6">
+    <!-- Header -->
+    <div class="mb-10">
+      <h1 class="text-yellow-500 text-4xl font-bold opacity-100 mb-4">Welcome!<br>To my Portfolio</h1>
+      <nav>
+        <ul class="flex flex-wrap gap-4 text-lg">
+          <li><a href="./html/Welcoming.html" class="hover:underline">Welcoming</a></li>
+          <li><a href="./html/Help.html" class="hover:underline">Help</a></li>
+          <li><a href="./html/profile.html" class="hover:underline">Profile</a></li>
+          <li><a href="./html/About.html" class="hover:underline">About</a></li>
+          <li><a href="./html/News.html" class="hover:underline">News</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+      <div>
+        <h3 class="text-2xl mb-2">Hello!!!</h3>
+        <h1 class="text-3xl font-bold mb-2">I'm <span id="D" class="text-blue-400">DUKUZUMUREMYI</span></h1>
+        <div class="overflow-hidden whitespace-nowrap">
+          <p class="inline-block animate-marquee text-xl font-semibold text-green-400">Jean Nepo Muscene</p>
+        </div>
+        <h2 class="text-xl mt-4">Programmer</h2>
+        <h2 class="text-xl">Software Engineer</h2>
+        <div class="mt-4 space-x-4">
+          <button onclick="location.href='./html/Help.html'" class="bg-blue-600 hover:bg-blue-800 text-white px-4 py-2 rounded">Hire me</button>
+          <button onclick="location.href='./html/About.html'" class="bg-green-600 hover:bg-green-800 text-white px-4 py-2 rounded">Work with Us</button>
+        </div>
+      </div>
+      <div>
+        <img src="./photos/1.jpg" alt="1" class="w-[350px] rounded-full shadow-lg" />
+      </div>
+    </div>
+
+    <!-- Activities -->
+    <div class="mt-12">
+      <h1 class="text-2xl font-bold mb-4">OUR DAILY ACTIVITIES</h1>
+      <ol class="list-decimal list-inside space-y-1">
+        <li>Monday: Onsite</li>
+        <li>Tuesday: Onsite</li>
+        <li>Wednesday: Onsite</li>
+        <li>Thursday: Onsite</li>
+        <li>Friday: Onsite</li>
+        <li>Saturday: Onsite</li>
+        <li>Sunday: Rest</li>
+      </ol>
+    </div>
+
+    <!-- Download CV -->
+    <div class="mt-6">
+      <a href="cv.docx" download class="text-blue-400 underline">Download My CV</a>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="mt-8 space-y-2">
+      <p>Email Us: <a href="mailto:dukuzenepose@gmail.com" class="text-blue-400">dukuzenepose@gmail.com</a></p>
+      <h3>Follow us on LinkedIn: <a href="https://www.linkedin.com/in/dukuzumuremyi-jean-nepomuscene-80018b324" target="_blank" class="text-blue-400">LinkedIn Profile</a></h3>
+      <h3>Phone: +250786194331, +250722314902</h3>
+      <h4><a href="https://www.google.com/maps?q=Kigali,+Muhima" target="_blank" class="text-blue-300">📍 Kigali, Muhima</a></h4>
+    </div>
+
+    <!-- Form -->
+    <div class="mt-10">
+      <h1 class="text-xl font-bold mb-4">Enter your information</h1>
+      <div class="space-y-4">
+        <div>
+          <label for="firstname" class="block">Firstname</label>
+          <input type="text" id="firstname" placeholder="Enter first name" class="w-full p-2 rounded text-black">
+        </div>
+        <div>
+          <label for="secondname" class="block">Second name</label>
+          <input type="text" id="secondname" placeholder="Enter second name" class="w-full p-2 rounded text-black">
+        </div>
+        <div>
+          <label for="phonenumber" class="block">Phone number</label>
+          <input type="text" id="phonenumber" placeholder="Enter your number" class="w-full p-2 rounded text-black">
+        </div>
+        <div>
+          <label for="email" class="block">E-mail</label>
+          <input type="email" id="email" placeholder="your email@gmail.com" class="w-full p-2 rounded text-black">
+        </div>
+        <div>
+          <label for="password" class="block">Password</label>
+          <input type="password" id="password" placeholder="Enter password" class="w-full p-2 rounded text-black">
+        </div>
+        <div>
+          <label for="remember" class="block">Remember me</label>
+          <input type="checkbox" id="remember" class="ml-2">
+        </div>
+        <div>
+          <button onclick="displayInfo()" class="bg-purple-600 hover:bg-purple-800 text-white px-4 py-2 rounded">Send</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="result" class="mt-6"></div>
+  </div>
+
+  <script>
+    function displayInfo() {
+      const firstname = document.getElementById("firstname").value;
+      const secondname = document.getElementById("secondname").value;
+      const phonenumber = document.getElementById("phonenumber").value;
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+      const remember = document.getElementById("remember").checked ? "Yes" : "No";
+
+      const output = `
+        Firstname: ${firstname} <br>
+        Second name: ${secondname} <br>
+        Phone number: ${phonenumber} <br>
+        Email: ${email} <br>
+        Password: ${password} <br>
+        Remember me: ${remember}
+      `;
+
+      const newWindow = window.open();
+      newWindow.document.write(output);
+      newWindow.document.close();
+    }
+  </script>
+</body>
+</html>

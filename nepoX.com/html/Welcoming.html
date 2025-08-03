@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nepos.Portfolio - Welcome</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-image: url('../photos/ppp.webp');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Custom marquee animation */
+    .marquee {
+      animation: marquee 10s linear infinite alternate;
+      white-space: nowrap;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+  </style>
+</head>
+<body class="text-white min-h-screen backdrop-blur-sm bg-black/70">
+  <div class="container mx-auto px-6 py-10">
+    <a href="../index.html" class="bg-black hover:bg-blue-600 text-white text-lg px-5 py-2 rounded-xl inline-block mb-6 no-underline">
+      Back
+    </a>
+
+    <h1 class="text-yellow-300 text-4xl font-bold marquee mb-10">
+      WELCOME TO MY PORTFOLIO
+    </h1>
+
+    <div class="bg-white/10 backdrop-blur-md p-6 rounded-xl shadow-xl space-y-6">
+      <h3 class="text-2xl font-semibold underline">About This Site</h3>
+      <p class="leading-relaxed">
+        Welcome to my personal portfolio! I'm excited to share my journey, projects, and achievements with you.
+        This platform is designed to offer a smooth and informative experience—whether you're here to explore my
+        academic background, view recent work, or connect for collaboration.
+      </p>
+
+      <p class="leading-relaxed">
+        I'm currently pursuing a degree in <strong>Computer Engineering</strong> with a passion for software development,
+        UI/UX design, and digital problem-solving. Feel free to browse through my portfolio, download my resume, or
+        reach out if you're interested in working together.
+      </p>
+
+      <h3 class="text-xl font-semibold underline mt-10">Let’s Connect!</h3>
+      <p>
+        Whether you’re a recruiter, developer, designer, or fellow student—thank you for visiting! I’d love to connect
+        and collaborate on future projects.
+      </p>
+    </div>
+  </div>
+</body>
+</html>

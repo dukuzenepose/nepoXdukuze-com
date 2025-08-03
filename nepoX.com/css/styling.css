@@ -1,0 +1,128 @@
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.links ul{
+  display: flex;
+  gap: 10px;
+}
+.links ul li{
+   display: flex;
+  font-size: 18px;
+  background-color:black;
+  padding: 10px 40px;
+  border-radius: 5px;
+  font-weight: bolder;
+  opacity: 1;
+  text-decoration: none;
+ 
+}
+.links ul li:hover{
+  background-color: blue;
+
+}
+body{
+  background-color:white;
+  margin: 0px 10%;
+  
+}
+.hero{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+   font-family: 'Segoe UI', sans-serif;
+}
+.hero img{
+border-radius: 50%
+
+
+}
+.btn1{
+ 
+  background-color: rgb(240, 236, 21);
+  padding:13px 50px;
+  color: black;
+  font-size: larger;
+ font-weight: bolder;
+  border-radius: 5px;
+}
+.btn2:hover {
+background-color: black;
+
+}
+.btn1:hover {
+background-color: blue;
+  }
+  .btn2 {
+  background-color: rgb(148, 148, 140);
+  padding:13px 50px;
+  color: white;
+  font-size: larger;
+  border-radius: 6px;
+   font-weight: bolder;
+  
+}
+#link{
+ background-color:black;
+  width:300px ;
+  padding:5px;
+  color: white;
+  font-size: larger;
+  border-radius: 6px;
+  text-decoration: underline;
+}
+#link:hover{
+  background-color:black;
+  padding:5px;
+  width: 300px;
+  color: red;
+  font-size: larger;
+  border-radius: 6px;
+}
+a{
+   color:white; 
+  text-decoration:none;
+}
+.Email a{
+color:rgb(15, 9, 9); 
+font-weight: bolder;
+  text-decoration: underline;
+  
+}
+.myform{
+    color:rgb(16, 16, 16);
+   font-weight: bolder;
+
+}
+label{
+display: inline-block;
+padding: 6px;
+margin-right: 40px;
+width:20px;
+}
+/* #T{
+  color: burlywood;
+  width: 40px;
+} */
+#D{
+color: yellowgreen;
+  width: 300px;
+  font-family: 'Segoe UI', sans-serif;
+ text-overflow: ellipsis;
+}
+marquee{color: blue;
+
+}
+#n{
+
+  background-color: blue; width:500px;
+}
+#result{
+margin-top: 20px; font-weight: bold;
+}
+#btn3{
+
+    color: black; background-color: blue; width: 100px; padding: 5px;
+     }
